@@ -14,7 +14,7 @@
 | **GitHub Username** | [`aditiSharma55555`](https://github.com/aditiSharma55555) |
 | **Forked Repository URL** | `https://github.com/aditiSharma55555/SSED-ESE-Set-B` |
 | **Upstream Repository URL** | `https://github.com/atindeRR/SSED-ESE-Set-B` |
-| **Pull Request URL** | *(Pending PR creation — updated immediately after PR submission)* |
+| **Pull Request URL** | [`https://github.com/atindeRR/SSED-ESE-Set-B/pull/69`](https://github.com/atindeRR/SSED-ESE-Set-B/pull/69) |
 | **Docker Hub Namespace** | `aditiis24` |
 | **Backend Docker Image** | [`aditiis24/food-ordering-backend:1.0`](https://hub.docker.com/r/aditiis24/food-ordering-backend) (also `:latest`) |
 | **Frontend Docker Image** | [`aditiis24/food-ordering-frontend:1.0`](https://hub.docker.com/r/aditiis24/food-ordering-frontend) (also `:latest`) |
